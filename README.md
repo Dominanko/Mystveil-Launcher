@@ -71,30 +71,6 @@ Run the launcher.
 
 Enjoy Minecraft with Mystveil!
 
-🖥️ System Requirements
-
-Requirement
-
-Details
-
-Operating System
-
-Windows
-
-Minecraft Edition
-
-Java Edition
-
-Java
-
-Depends on Minecraft version
-
-Internet
-
-Required for downloads and authentication
-
-Requirements may change as development progresses.
-
 🛠️ Development
 
 Mystveil Launcher is currently under development.
