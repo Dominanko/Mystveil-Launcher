@@ -28,19 +28,19 @@ Whether you're playing casually, exploring modded worlds, or enjoying your favor
 Take a look at Mystveil Launcher.
 
 <p align="center">
-  <img src="screenshots/home.png" width="85%" alt="Mystveil Home Screen">
+  <img src="screenshots/home1.png" width="85%" alt="Mystveil Home Screen">
   <br>
   <i>Main launcher interface</i>
 </p>
 
 <p align="center">
-  <img src="screenshots/instances.png" width="85%" alt="Mystveil Instances">
+  <img src="screenshots/instances1.png" width="85%" alt="Mystveil Instances">
   <br>
   <i>Instance management</i>
 </p>
 
 <p align="center">
-  <img src="screenshots/settings.png" width="85%" alt="Mystveil Settings">
+  <img src="screenshots/settings1.png" width="85%" alt="Mystveil Settings">
   <br>
   <i>Launcher settings</i>
 </p>
